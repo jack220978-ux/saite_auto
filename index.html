@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Вадим - живые сайты для вашего бизнеса</title>
-<meta name="description" content="Делаю одностраничные сайты для вашего бизнеса: в вашем стиле, с живыми анимациями и кнопкой заявки в мессенджер. Демо - бесплатно, до оплаты. 10 работ в Москве, Казани и Петербурге.">
+<meta name="description" content="Делаю одностраничные сайты для вашего бизнеса: в вашем стиле, с живыми анимациями и кнопкой заявки в мессенджер. Демо - бесплатно, до оплаты. 12 работ в Москве, Казани и Петербурге.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -298,14 +298,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="hero-in">
     <div class="hello"><i>В</i>Привет, я Вадим</div>
     <h1 aria-label="Живые сайты для вашего бизнеса"><span class="line tall" aria-hidden="true"><span><span class="live">Живые</span> <span class="live">сайты</span></span></span><span class="line tall" aria-hidden="true"><span><span class="live">для</span> <span class="live">вашего<span class="squig"><svg viewBox="0 0 400 20" preserveAspectRatio="none"><path d="M0 10 Q 25 0 50 10 T 100 10 T 150 10 T 200 10 T 250 10 T 300 10 T 350 10 T 400 10"/></svg></span></span></span></span><span class="line tall" aria-hidden="true"><span class="acc live">бизнеса</span></span></h1>
-    <p>Делаю одностраничные сайты, как эти 10 вокруг, - под вашу нишу, ваши правки и ваши задачи. С кнопкой заявки в мессенджер. Демо - бесплатно, до оплаты.</p>
+    <p>Делаю одностраничные сайты, как эти 12 вокруг, - под вашу нишу, ваши правки и ваши задачи. С кнопкой заявки в мессенджер. Демо - бесплатно, до оплаты.</p>
     <div class="actions">
       <a class="btn btn-main" href="pakety.html">Заказать сайт</a>
       <a class="btn btn-line" href="#raboty">Смотреть работы</a>
     </div>
     <div class="stats">
-      <div><b data-n="10">10</b><small>сайтов в работах</small></div>
-      <div><b data-n="10">10</b><small>разных ниш</small></div>
+      <div><b data-n="12">12</b><small>сайтов в работах</small></div>
+      <div><b data-n="12">12</b><small>разных ниш</small></div>
       <div><b data-n="3">3</b><small>города</small></div>
     </div>
   </div>
@@ -420,6 +420,8 @@ var CONTACT = {
 
 // ===== Работы на витрине =====
 var SITES = [
+  { slug:'divan', name:'Divan', niche:'Ресторан восточной кухни', city:'', cat:'Еда и цветы', pal:['#0d0b09','#c8a25c','#c8322b','#f5efe6'], desc:'Ресторан: терраса, сад и два этажа залов - меню на русском и узбекском, бронь стола.', feat:'Свет в зале меняется от дня к вечеру при прокрутке, тёмная и светлая темы на выбор.' },
+  { slug:'orbital', name:'ORBITAL', niche:'3D-сайт на Three.js', city:'', cat:'3D и эффекты', pal:['#0a0e1a','#5ee9ff','#7dd3fc','#f5f7ff'], desc:'Демо страницы с живой трёхмерной сценой прямо в браузере - без плагинов и установки.', feat:'Металлическая тора-связка в космической пыли: камера дышит с курсором, скролл летит сквозь туман.' },
   { slug:'lolita-kazan', name:'Лолита', niche:'Торты на заказ', city:'Казань', cat:'Еда и цветы', pal:['#ff5c9a','#ffd23f','#4fd1ae','#3a2350'], desc:'Радостный сайт кондитерской: детские праздники, большие торты и заказ по телефону.', feat:'3D-карусель тортов и калькулятор, где торт растёт ярусами под число гостей.' },
   { slug:'chasy-gorohovaya-spb', name:'Часовая мастерская', niche:'Ремонт часов', city:'Санкт-Петербург', cat:'Мастерские', pal:['#0d1320','#e2cfac','#b8925a','#f4efe6'], desc:'Сайт в стиле дорогой часовой марки: услуги, цены и звонок мастеру.', feat:'Объёмные часы показывают точное время Петербурга и поворачиваются за мышкой.' },
   { slug:'borodach-moskva', name:'Borodach', niche:'Барбершоп', city:'Москва', cat:'Красота', pal:['#12322a','#d2ad66','#b5733a','#efe6d4'], desc:'Барбершоп в духе английского клуба: реальные цены с Карт и запись в WhatsApp.', feat:'Крутящийся 3D-столб барбера и запись «в один клик» на нужную услугу.' },
@@ -448,7 +450,7 @@ var SITES = [
         '<div class="phone" data-par><img src="_obshee/shots/' + s.slug + '-mob.jpg" alt="Сайт ' + s.name + ' на телефоне" loading="lazy"></div>' +
       '</a>' +
       '<div class="meta">' +
-        '<div class="tags"><span class="demo">Демо-проект</span><span>' + s.niche + ' · ' + s.city + '</span></div>' +
+        '<div class="tags"><span class="demo">Демо-проект</span><span>' + s.niche + (s.city ? ' · ' + s.city : '') + '</span></div>' +
         '<h3>' + s.name + '</h3>' +
         '<div class="palette"><span>' + s.pal.map(function(c){ return '<i style="background:' + c + '"></i>'; }).join('') + '</span>палитра этого сайта</div>' +
         '<p>' + s.desc + '</p>' +
