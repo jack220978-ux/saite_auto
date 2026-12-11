@@ -2,17 +2,17 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Divan · ресторан в {{город}}: терраса, сад, банкеты</title>
-<meta name="description" content="Ресторан Divan в {{город}}: восточная кухня, терраса и сад, два этажа залов, VIP-кабинет. Бронирование стола за минуту.">
+<title>Divan · ресторан в Ташкенте: терраса, сад, банкеты</title>
+<meta name="description" content="Ресторан Divan в Ташкенте: восточная кухня, терраса и сад, два этажа залов, VIP-кабинет. Учебный сайт на тестовых данных.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Divan">
-<meta property="og:title" content="Ресторан Divan в {{город}}: терраса, сад и два этажа залов">
-<meta property="og:description" content="Восточная кухня, терраса и сад, банкетные залы и VIP-кабинет. Стол ждёт вас – бронируйте за минуту.">
-<meta property="og:url" content="https://qp2rsl3l6be3i.kimi.page">
-<meta property="og:image" content="https://qp2rsl3l6be3i.kimi.page/assets/og.jpg">
+<meta property="og:title" content="Ресторан Divan в Ташкенте: терраса, сад и два этажа залов">
+<meta property="og:description" content="Восточная кухня, терраса и сад, банкетные залы и VIP-кабинет. Учебный сайт на тестовых данных.">
+<meta property="og:url" content="https://www.vadimsait.ru/divan/">
+<meta property="og:image" content="https://www.vadimsait.ru/divan/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,9 +23,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%274%27 y=%2712%27 width=%2724%27 height=%2712%27 rx=%274%27 fill=%27%23c8322b%27/%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%276%27 rx=%273%27 fill=%27%23c8a25c%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="vibe.css">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"Divan","description":"Ресторан восточной кухни: терраса, сад, два этажа залов, банкеты и VIP-кабинет.","url":"https://qp2rsl3l6be3i.kimi.page","image":"https://qp2rsl3l6be3i.kimi.page/assets/og.jpg","telephone":"{{телефон}}","openingHours":"{{часы}}","address":{"@type":"PostalAddress","streetAddress":"{{адрес}}","addressLocality":"{{город}}"},"servesCuisine":"Восточная"}
-</script>
 <style>
   /* ---- тема: чёрный фон, белый текст, красный и золотой акценты (ТЗ) -------- */
   /* drift-остановки объявлены переменными, чтобы движок перекрашивал фон в обеих темах */
@@ -172,7 +169,7 @@
   .menu-card__body p { color: var(--v-ink-soft); font-size: var(--v-t-sm); text-wrap: pretty; }
   .menu-card--wide { grid-column: span 2; }
   .menu-card--wide img { aspect-ratio: 8 / 3.9; }
-  /* девятая плитка – вызов «Полное меню», закрывает пустую ячейку сетки */
+  /* девятая плитка – вызов «Вопросы по меню», закрывает пустую ячейку сетки */
   .menu-card--cta { background: linear-gradient(135deg, var(--v-accent-10), var(--v-surface)); box-shadow: var(--v-e1), inset 0 0 0 1px color-mix(in oklab, var(--v-accent) 35%, transparent); }
   .menu-card--cta .menu-card__body { align-content: center; justify-items: start; gap: var(--v-3); padding: var(--v-5); }
   .menu-card--cta h3 { color: var(--v-gold); }
@@ -197,8 +194,8 @@
   /* ---- акт 3 · о ресторане: терраса, сад, два этажа ------------------------ */
   .poka__head { display: grid; gap: var(--v-3); margin-bottom: var(--v-7); max-width: 56rem; }
   .poka__head .v-display--lg { font-size: clamp(1.9rem, 1.2rem + 2.3vw, 3.3rem); }
-  .poka__grid { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: var(--v-8) var(--v-9); align-items: start; }
-  .poka__fig { position: relative; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); aspect-ratio: 4 / 3; background: var(--v-surface); }
+  .poka__grid { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: var(--v-8) var(--v-9); align-items: stretch; }
+  .poka__fig { position: relative; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); height: 100%; background: var(--v-surface); }
   .poka__fig img { width: 100%; height: 100%; object-fit: cover; }
   .poka__fig figcaption { position: absolute; left: var(--v-4); right: var(--v-4); bottom: var(--v-4); z-index: 1; font-size: var(--v-t-sm); color: var(--v-ink); max-width: 40ch;
     padding: .6em .9em; border-radius: calc(var(--v-radius) - 4px); background: var(--v-canvas-85); box-shadow: 0 0 0 1px var(--v-hair); }
@@ -214,6 +211,7 @@
   @media (max-width: 860px) {
     .poka__head { margin-bottom: var(--v-6); }
     .poka__grid { grid-template-columns: 1fr; gap: var(--v-6); }
+    .poka__fig { height: auto; aspect-ratio: 4 / 3; }
     .turn { padding: var(--v-5); }
     .rows h3 { font-size: var(--v-t-base); }
   }
@@ -321,7 +319,7 @@
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
       </button>
       <button class="icon-btn" type="button" data-lang-toggle data-i18n-aria="a11y.lang" aria-label="Сменить язык"><span data-lang-label>RU</span></button>
-      <a class="v-btn" href="{{ссылка-брони}}" target="_blank" rel="noopener" data-i18n="cta.book">Забронировать стол</a>
+      <a class="v-btn" href="https://max.ru/u/f9LHodD0cOJ_vQ9h4rVL3jrvMnj8K1f0FIcqn7cHJMQUNYrrIljw-24Wddg" target="_blank" rel="noopener" data-i18n="cta.book">Бронь в MAX</a>
     </div>
   </header>
 
@@ -344,16 +342,16 @@
 
         <div class="hero__note" data-v-cue="0 1 0 0" data-v-rise="0">
           <span class="v-label" data-i18n="hero.note">Работаем ежедневно</span>
-          <span class="v-nums">{{часы}}</span>
+          <span class="v-nums">12:00-23:00</span>
         </div>
 
         <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 1 0 0" data-v-rise="0">
-          <span class="v-label hero__label" data-i18n="hero.label">Ресторан восточной кухни · {{город}}</span>
+          <span class="v-label hero__label" data-i18n="hero.label">Ресторан восточной кухни · Ташкент</span>
           <h1 class="v-display v-display--xl" data-v-kinetic="lines">Divan</h1>
-          <p class="v-lede" data-i18n="hero.lede">Терраса, сад и два этажа залов. Стол ждёт вас – бронируйте за минуту.</p>
+          <p class="v-lede" data-i18n="hero.lede">Терраса, сад и два этажа залов. Плов из казана и шашлык на углях.</p>
           <div class="hero__cta">
-            <a class="v-btn" href="{{ссылка-брони}}" target="_blank" rel="noopener" data-i18n="cta.book">Забронировать стол</a>
-            <a class="hero__tel" href="tel:{{телефон}}"><span data-i18n="hero.tel">или позвоните</span> <b>{{телефон}}</b></a>
+            <a class="v-btn" href="https://max.ru/u/f9LHodD0cOJ_vQ9h4rVL3jrvMnj8K1f0FIcqn7cHJMQUNYrrIljw-24Wddg" target="_blank" rel="noopener" data-i18n="cta.book">Бронь в MAX</a>
+            <a class="hero__tel" href="#menu" data-i18n="hero.tel">Посмотреть меню</a>
           </div>
         </div>
       </div>
@@ -365,7 +363,7 @@
         <div class="menu__head" data-v-in data-v-stagger="70">
           <span class="v-label lbl-gold" data-i18n="menu.label">Меню</span>
           <h2 class="v-display v-display--lg" data-i18n="menu.h2">Восемь разделов – от завтраков до винной карты</h2>
-          <p data-i18n="menu.lead">Выберите раздел – полное меню пришлём в Telegram или покажем за столом.</p>
+          <p data-i18n="menu.lead">Выберите раздел, чтобы посмотреть блюда.</p>
         </div>
         <div class="menu-grid" data-v-in data-v-stagger="60">
           <article class="menu-card">
@@ -402,9 +400,9 @@
           </article>
           <article class="menu-card menu-card--cta">
             <div class="menu-card__body">
-              <h3 data-i18n="menu.cta.h">Полное меню</h3>
-              <p data-i18n="menu.cta.p">Все блюда, цены и винная карта – пришлём в Telegram за минуту.</p>
-              <a class="v-btn" href="{{ссылка-телеграм}}" target="_blank" rel="noopener" data-i18n="menu.cta.btn">Открыть меню</a>
+              <h3 data-i18n="menu.cta.h">Вопросы по меню</h3>
+              <p data-i18n="menu.cta.p">Есть вопрос о меню? Откройте чат в MAX.</p>
+              <a class="v-btn" href="https://max.ru/u/f9LHodD0cOJ_vQ9h4rVL3jrvMnj8K1f0FIcqn7cHJMQUNYrrIljw-24Wddg" target="_blank" rel="noopener" data-i18n="menu.cta.btn">Написать в MAX</a>
             </div>
           </article>
         </div>
@@ -472,27 +470,27 @@
             <div class="banq__copy">
               <article class="banq__one" data-v-cue="0 0.36 0 0.06">
                 <span class="v-label" data-i18n="b.1.label">Зал 1 · первый этаж</span>
-                <h3 class="v-display v-display--lg">{{зал 1}}</h3>
+                <h3 class="v-display v-display--lg">Большой зал</h3>
                 <p data-i18n="b.1.p">Большой зал для свадеб и юбилеев: длинные столы, свой вход, музыка до закрытия.</p>
                 <ul class="banq__facts">
-                  <li><b data-i18n="b.capacity">Вместимость</b><span data-i18n="b.1.f1">до {{мест 1}} гостей</span></li>
+                  <li><b data-i18n="b.capacity">Вместимость</b><span data-i18n="b.1.f1">до 80 гостей</span></li>
                   <li><b data-i18n="b.format">Формат</b><span data-i18n="b.1.f2">банкет или фуршет</span></li>
                 </ul>
                 <div class="banq__cta">
-                  <a class="v-btn" href="{{ссылка-брони}}" target="_blank" rel="noopener" data-i18n="cta.request">Оставить заявку</a>
+                  <a class="v-btn" href="https://max.ru/u/f9LHodD0cOJ_vQ9h4rVL3jrvMnj8K1f0FIcqn7cHJMQUNYrrIljw-24Wddg" target="_blank" rel="noopener" data-i18n="cta.request">Оставить заявку</a>
                   <span class="banq__hint" data-i18n="banquet.hint">Листайте, тапните или свайпните – залы сменятся</span>
                 </div>
               </article>
               <article class="banq__one" data-v-cue="0.34 0.7 0.06 0.06">
                 <span class="v-label" data-i18n="b.2.label">Зал 2 · второй этаж</span>
-                <h3 class="v-display v-display--lg">{{зал 2}}</h3>
+                <h3 class="v-display v-display--lg">Малый зал</h3>
                 <p data-i18n="b.2.p">Уютный зал для семейного праздника: круглые столы, мягкий свет, свой балкон.</p>
                 <ul class="banq__facts">
-                  <li><b data-i18n="b.capacity">Вместимость</b><span data-i18n="b.2.f1">до {{мест 2}} гостей</span></li>
+                  <li><b data-i18n="b.capacity">Вместимость</b><span data-i18n="b.2.f1">до 40 гостей</span></li>
                   <li><b data-i18n="b.format">Формат</b><span data-i18n="b.2.f2">банкет или фуршет</span></li>
                 </ul>
                 <div class="banq__cta">
-                  <a class="v-btn" href="{{ссылка-брони}}" target="_blank" rel="noopener" data-i18n="cta.request">Оставить заявку</a>
+                  <a class="v-btn" href="https://max.ru/u/f9LHodD0cOJ_vQ9h4rVL3jrvMnj8K1f0FIcqn7cHJMQUNYrrIljw-24Wddg" target="_blank" rel="noopener" data-i18n="cta.request">Оставить заявку</a>
                 </div>
               </article>
               <article class="banq__one" data-v-cue="0.68 1 0.06 0">
@@ -500,11 +498,11 @@
                 <h3 class="v-display v-display--lg" data-i18n="b.3.h">VIP-кабинет</h3>
                 <p data-i18n="b.3.p">Отдельный кабинет с диваном и шторами – для тех, кто хочет поговорить без лишних глаз.</p>
                 <ul class="banq__facts">
-                  <li><b data-i18n="b.capacity">Вместимость</b><span data-i18n="b.3.f1">до {{мест vip}} гостей</span></li>
+                  <li><b data-i18n="b.capacity">Вместимость</b><span data-i18n="b.3.f1">до 12 гостей</span></li>
                   <li><b data-i18n="b.format">Формат</b><span data-i18n="b.3.f2">закрытый ужин</span></li>
                 </ul>
                 <div class="banq__cta">
-                  <a class="v-btn" href="{{ссылка-брони}}" target="_blank" rel="noopener" data-i18n="cta.request">Оставить заявку</a>
+                  <a class="v-btn" href="https://max.ru/u/f9LHodD0cOJ_vQ9h4rVL3jrvMnj8K1f0FIcqn7cHJMQUNYrrIljw-24Wddg" target="_blank" rel="noopener" data-i18n="cta.request">Оставить заявку</a>
                 </div>
               </article>
             </div>
@@ -513,29 +511,28 @@
       </div>
     </section>
 
-    <!-- 5 · ДЕЙСТВИЕ: бронирование, контакты, Telegram, наверх -->
+    <!-- 5 · Бронирование, контакты, MAX -->
     <section data-v-act="pin" data-v-span="1.05" data-v-drift="var(--d1)" id="kontakty" aria-label="Контакты">
       <div data-v-stage>
         <div class="close" data-v-spotlight>
           <div class="close__inner">
             <div data-v-cue="0.04">
               <h2 class="v-display v-display--lg" data-i18n="close.h2">Забронируйте стол</h2>
-              <p class="v-lede" data-i18n="close.lede">Напишите в Telegram или позвоните – подтвердим стол в часы работы.</p>
+              <p class="v-lede" data-i18n="close.lede">Кнопка откроет MAX для тестовой заявки. Столик через этот сайт забронировать нельзя.</p>
               <div class="close__cta">
-                <a class="v-btn" href="{{ссылка-брони}}" target="_blank" rel="noopener" data-v-magnet="0.22" data-v-rise="0" data-i18n="cta.book">Забронировать стол</a>
-                <a class="close__tel" href="tel:{{телефон}}">{{телефон}}</a>
+                <a class="v-btn" href="https://max.ru/u/f9LHodD0cOJ_vQ9h4rVL3jrvMnj8K1f0FIcqn7cHJMQUNYrrIljw-24Wddg" target="_blank" rel="noopener" data-v-magnet="0.22" data-v-rise="0" data-i18n="cta.book">Бронь в MAX</a>
               </div>
-              <p class="close__hint" data-i18n="close.hint">Для банкета назовите дату и число гостей – предложим зал и расчёт.</p>
+              <p class="close__hint" data-i18n="close.hint">Для теста можно указать дату и число гостей.</p>
             </div>
             <div class="close__meta" data-v-cue="0.1">
-              <span><b data-i18n="meta.hours">Часы работы</b><span>{{часы}}, </span><span data-i18n="close.daily">ежедневно</span></span>
-              <span><b data-i18n="meta.address">Адрес</b>{{адрес}}, {{город}}</span>
-              <span><b>Telegram</b><a class="tg-btn" href="{{ссылка-телеграм}}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-.9.5l.3-4.7L18 6.9c.4-.3-.1-.5-.6-.2L7.2 13.1 2.6 11.7c-1-.3-1-1 .2-1.5l18-6.9c.8-.3 1.5.2 1.1 1.3z"/></svg><span data-i18n="close.tg">Написать в Telegram</span></a></span>
+              <span><b data-i18n="meta.hours">Часы работы</b><span>12:00-23:00, </span><span data-i18n="close.daily">ежедневно</span></span>
+              <span><b data-i18n="meta.address">Город</b><span data-i18n="meta.city">Ташкент</span></span>
+              <span><b>MAX</b><a class="tg-btn" href="https://max.ru/u/f9LHodD0cOJ_vQ9h4rVL3jrvMnj8K1f0FIcqn7cHJMQUNYrrIljw-24Wddg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-.9.5l.3-4.7L18 6.9c.4-.3-.1-.5-.6-.2L7.2 13.1 2.6 11.7c-1-.3-1-1 .2-1.5l18-6.9c.8-.3 1.5.2 1.1 1.3z"/></svg><span data-i18n="close.tg">Написать в MAX</span></a></span>
             </div>
           </div>
           <footer class="foot">
             <span data-i18n="foot.left">Divan · ресторан восточной кухни</span>
-            <span class="foot__more">{{адрес}}, {{город}} · {{часы}}</span>
+            <span class="foot__more" data-i18n="foot.sample">Учебный сайт. Данные тестовые.</span>
             <a class="foot__top" href="#top"><span data-i18n="foot.top">Наверх</span> ↑</a>
           </footer>
         </div>
@@ -633,16 +630,16 @@
   /* Языки: русский и узбекский, весь текст из словаря; выбор сохраняется. */
   var I18N = {
     ru: {
-      'meta.title': 'Divan · ресторан в {{город}}: терраса, сад, банкеты',
+      'meta.title': 'Divan · ресторан в Ташкенте: терраса, сад, банкеты',
       'nav.menu': 'Меню', 'nav.about': 'О ресторане', 'nav.banquet': 'Банкеты', 'nav.contacts': 'Контакты',
-      'cta.book': 'Забронировать стол', 'cta.request': 'Оставить заявку',
+      'cta.book': 'Бронь в MAX', 'cta.request': 'Оставить заявку',
       'a11y.theme': 'Сменить тему', 'a11y.lang': 'Сменить язык',
-      'hero.label': 'Ресторан восточной кухни · {{город}}',
-      'hero.lede': 'Терраса, сад и два этажа залов. Стол ждёт вас – бронируйте за минуту.',
-      'hero.tel': 'или позвоните', 'hero.note': 'Работаем ежедневно',
+      'hero.label': 'Ресторан восточной кухни · Ташкент',
+      'hero.lede': 'Терраса, сад и два этажа залов. Плов из казана и шашлык на углях.',
+      'hero.tel': 'Посмотреть меню', 'hero.note': 'Работаем ежедневно',
       'menu.label': 'Меню',
       'menu.h2': 'Восемь разделов – от завтраков до винной карты',
-      'menu.lead': 'Выберите раздел – полное меню пришлём в Telegram или покажем за столом.',
+      'menu.lead': 'Выберите раздел, чтобы посмотреть блюда.',
       'menu.1.h': 'Завтраки', 'menu.1.p': 'Лепёшка из тандыра, яйца, мёд и сливки – с утра до полудня.',
       'menu.2.h': 'Обеды', 'menu.2.p': 'Сет дня: суп, салат и горячее за полчаса.',
       'menu.3.h': 'Основное', 'menu.3.p': 'Плов, шашлык и горячие блюда – то, ради чего приходят.',
@@ -651,7 +648,7 @@
       'menu.6.h': 'Бар', 'menu.6.p': 'Коктейли и безалкогольные миксы – вечером у стойки.',
       'menu.7.h': 'Винная карта', 'menu.7.p': 'Красное и белое к основным блюдам – подскажем пару.',
       'menu.8.h': 'Чай и кофе', 'menu.8.p': 'Зелёный чай в пиалах и свежесваренный кофе.',
-      'menu.cta.h': 'Полное меню', 'menu.cta.p': 'Все блюда, цены и винная карта – пришлём в Telegram за минуту.', 'menu.cta.btn': 'Открыть меню',
+      'menu.cta.h': 'Вопросы по меню', 'menu.cta.p': 'Есть вопрос о меню? Откройте чат в MAX.', 'menu.cta.btn': 'Написать в MAX',
       'about.label': 'О ресторане', 'about.h2': 'Терраса, сад и два этажа',
       'about.caption': 'Терраса вечером: гирлянды, сад, столики среди зелени.',
       'about.1.h': 'Терраса', 'about.1.p': 'Летняя терраса под открытым небом: столики среди зелени, тёплый свет гирлянд вечером.',
@@ -665,31 +662,31 @@
       'b.capacity': 'Вместимость', 'b.format': 'Формат',
       'b.1.label': 'Зал 1 · первый этаж',
       'b.1.p': 'Большой зал для свадеб и юбилеев: длинные столы, свой вход, музыка до закрытия.',
-      'b.1.f1': 'до {{мест 1}} гостей', 'b.1.f2': 'банкет или фуршет',
+      'b.1.f1': 'до 80 гостей', 'b.1.f2': 'банкет или фуршет',
       'b.2.label': 'Зал 2 · второй этаж',
       'b.2.p': 'Уютный зал для семейного праздника: круглые столы, мягкий свет, свой балкон.',
-      'b.2.f1': 'до {{мест 2}} гостей', 'b.2.f2': 'банкет или фуршет',
+      'b.2.f1': 'до 40 гостей', 'b.2.f2': 'банкет или фуршет',
       'b.3.h': 'VIP-кабинет',
       'b.3.p': 'Отдельный кабинет с диваном и шторами – для тех, кто хочет поговорить без лишних глаз.',
-      'b.3.f1': 'до {{мест vip}} гостей', 'b.3.f2': 'закрытый ужин',
+      'b.3.f1': 'до 12 гостей', 'b.3.f2': 'закрытый ужин',
       'close.h2': 'Забронируйте стол',
-      'close.lede': 'Напишите в Telegram или позвоните – подтвердим стол в часы работы.',
-      'close.hint': 'Для банкета назовите дату и число гостей – предложим зал и расчёт.',
-      'close.daily': 'ежедневно', 'close.tg': 'Написать в Telegram',
-      'meta.hours': 'Часы работы', 'meta.address': 'Адрес',
-      'foot.left': 'Divan · ресторан восточной кухни', 'foot.top': 'Наверх'
+      'close.lede': 'Кнопка откроет MAX для тестовой заявки. Столик через этот сайт забронировать нельзя.',
+      'close.hint': 'Для теста можно указать дату и число гостей.',
+      'close.daily': 'ежедневно', 'close.tg': 'Написать в MAX',
+      'meta.hours': 'Часы работы', 'meta.address': 'Город', 'meta.city': 'Ташкент',
+      'foot.left': 'Divan · ресторан восточной кухни', 'foot.top': 'Наверх', 'foot.sample': 'Учебный сайт. Данные тестовые.'
     },
     uz: {
-      'meta.title': 'Divan · {{город}}даги restoran: terrasa, bog‘, banketlar',
+      'meta.title': 'Divan · Toshkentdagi restoran: terrasa, bog‘, banketlar',
       'nav.menu': 'Menyu', 'nav.about': 'Restoran haqida', 'nav.banquet': 'Banketlar', 'nav.contacts': 'Aloqa',
-      'cta.book': 'Stol band qilish', 'cta.request': 'Ariza qoldirish',
+      'cta.book': 'MAX orqali band qilish', 'cta.request': 'Ariza qoldirish',
       'a11y.theme': 'Mavzuni almashtirish', 'a11y.lang': 'Tilni almashtirish',
-      'hero.label': 'Sharq taomlari restorani · {{город}}',
-      'hero.lede': 'Terrasa, bog‘ va ikki qavatli zallar. Stol sizni kutadi – bir daqiqada band qiling.',
-      'hero.tel': 'yoki qo‘ng‘iroq qiling', 'hero.note': 'Har kuni ochiq',
+      'hero.label': 'Sharq taomlari restorani · Toshkent',
+      'hero.lede': 'Terrasa, bog‘ va ikki qavatli zallar. Qozonda pishirilgan palov va ko‘mirda shashlik.',
+      'hero.tel': 'Menyuni ko‘rish', 'hero.note': 'Har kuni ochiq',
       'menu.label': 'Menyu',
       'menu.h2': 'Sakkiz bo‘lim – nonushtadan sharob kartasigacha',
-      'menu.lead': 'Bo‘limni tanlang – to‘liq menyuni Telegramda yuboramiz yoki stolga olib kelamiz.',
+      'menu.lead': 'Taomlarni ko‘rish uchun bo‘limni tanlang.',
       'menu.1.h': 'Nonushta', 'menu.1.p': 'Tandir noni, tuxum, asal va qaymoq – ertalabdan tushlikkacha.',
       'menu.2.h': 'Tushlik', 'menu.2.p': 'Kun seti: sho‘rva, salat va issiq taom yarim soatda.',
       'menu.3.h': 'Asosiy taomlar', 'menu.3.p': 'Palov, shashlik va issiq taomlar – asl maqsad shu.',
@@ -698,7 +695,7 @@
       'menu.6.h': 'Bar', 'menu.6.p': 'Kokteyllar va alkogolsiz mikslar – oqshom bar stolida.',
       'menu.7.h': 'Sharob kartasi', 'menu.7.p': 'Asosiy taomlarga qizil va oq sharob – juftlikni maslahat beramiz.',
       'menu.8.h': 'Choy va kofe', 'menu.8.p': 'Piyolalarda ko‘k choy va yangi qaynatilgan kofe.',
-      'menu.cta.h': 'To‘liq menyu', 'menu.cta.p': 'Barcha taomlar, narxlar va sharob kartasi – bir daqiqada Telegramda yuboramiz.', 'menu.cta.btn': 'Menyuni ochish',
+      'menu.cta.h': 'Menyu bo‘yicha savollar', 'menu.cta.p': 'Menyu haqida savolingiz bormi? MAX orqali yozing.', 'menu.cta.btn': 'MAX orqali yozish',
       'about.label': 'Restoran haqida', 'about.h2': 'Terrasa, bog‘ va ikki qavat',
       'about.caption': 'Terrasa oqshom: girlyandalar, bog‘, yashillik orasidagi stollar.',
       'about.1.h': 'Terrasa', 'about.1.p': 'Ochiq osmon ostidagi yozgi terrasa: yashillik orasidagi stollar, oqshom girlyandalarning iliq nuri.',
@@ -712,19 +709,19 @@
       'b.capacity': 'Sig‘imi', 'b.format': 'Format',
       'b.1.label': '1-zal · birinchi qavat',
       'b.1.p': 'To‘y va yubileylar uchun katta zal: uzun stollar, alohida kirish, yopilishgacha musiqa.',
-      'b.1.f1': '{{мест 1}} mehmongacha', 'b.1.f2': 'banket yoki furshet',
+      'b.1.f1': '80 mehmongacha', 'b.1.f2': 'banket yoki furshet',
       'b.2.label': '2-zal · ikkinchi qavat',
       'b.2.p': 'Oila bayrami uchun shinam zal: yumaloq stollar, mayin yorug‘lik, alohida balkon.',
-      'b.2.f1': '{{мест 2}} mehmongacha', 'b.2.f2': 'banket yoki furshet',
+      'b.2.f1': '40 mehmongacha', 'b.2.f2': 'banket yoki furshet',
       'b.3.h': 'VIP-xona',
       'b.3.p': 'Divan va pardalari bo‘lgan alohida xona – begona ko‘zlarsiz suhbat uchun.',
-      'b.3.f1': '{{мест vip}} mehmongacha', 'b.3.f2': 'yopiq kechki ovqat',
+      'b.3.f1': '12 mehmongacha', 'b.3.f2': 'yopiq kechki ovqat',
       'close.h2': 'Stol band qiling',
-      'close.lede': 'Telegramda yozing yoki qo‘ng‘iroq qiling – ish vaqtida stolni tasdiqlaymiz.',
-      'close.hint': 'Banket uchun sanani va mehmonlar sonini ayting – zal va smeta taklif qilamiz.',
-      'close.daily': 'har kuni', 'close.tg': 'Telegramda yozish',
-      'meta.hours': 'Ish vaqti', 'meta.address': 'Manzil',
-      'foot.left': 'Divan · sharq taomlari restorani', 'foot.top': 'Yuqoriga'
+      'close.lede': 'Tugma sinov arizasi uchun MAX ilovasini ochadi. Sayt orqali stol band qilib bo‘lmaydi.',
+      'close.hint': 'Sinov uchun sana va mehmonlar sonini yozishingiz mumkin.',
+      'close.daily': 'har kuni', 'close.tg': 'MAX orqali yozish',
+      'meta.hours': 'Ish vaqti', 'meta.address': 'Shahar', 'meta.city': 'Toshkent',
+      'foot.left': 'Divan · sharq taomlari restorani', 'foot.top': 'Yuqoriga', 'foot.sample': 'O‘quv sayti. Ma’lumotlar sinov uchun.'
     }
   };
   (function () {
