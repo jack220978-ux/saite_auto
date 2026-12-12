@@ -68,9 +68,10 @@ h1.jelly .live{animation:jelly .8s cubic-bezier(.2,1.4,.4,1)}
 @media (prefers-reduced-motion:reduce){h1 .ch,h1 .acc .ch,h1 .squig svg{animation:none}}
 .hero-in p{font-size:clamp(17px,1.6vw,20px);color:#4b5559;margin:24px auto 34px;max-width:600px}
 .hero-in .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.stats{display:flex;justify-content:center;gap:clamp(22px,5vw,60px);margin-top:44px}
-.stats b{font-family:var(--head);font-size:clamp(28px,3.4vw,42px);font-weight:700;display:block;line-height:1}
-.stats small{color:var(--muted);font-size:14px;font-weight:600}
+.stats{--value-size:clamp(28px,3.4vw,42px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(4px,1.5vw,20px);max-width:480px;margin:44px auto 0}
+.stats b{display:grid;place-items:center;min-height:var(--value-size);font-family:var(--head);font-size:var(--value-size);font-weight:700;line-height:1}
+.stats small{display:block;margin-top:5px;color:var(--muted);font-size:clamp(11px,2.9vw,14px);font-weight:600;line-height:1.25}
+.stats .stats-word{align-items:start;font-size:clamp(18px,2.2vw,28px);font-weight:800;letter-spacing:.02em}
 .hero-shade{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(closest-side at 50% 52%,rgba(244,237,228,.92) 35%,rgba(244,237,228,.55) 62%,rgba(244,237,228,0) 100%)}
 .scroll-hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:3;font-size:13px;color:var(--muted);font-weight:600;display:flex;flex-direction:column;align-items:center;gap:6px}
 .scroll-hint span{width:22px;height:34px;border-radius:12px;border:2px solid var(--muted);position:relative}
@@ -306,7 +307,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div class="stats">
       <div><b data-n="12">12</b><small>сайтов в работах</small></div>
       <div><b data-n="12">12</b><small>разных ниш</small></div>
-      <div><b data-n="3">3</b><small>города</small></div>
+      <div><b class="stats-word">ЛЮБОЙ</b><small>город</small></div>
     </div>
   </div>
   <div class="scroll-hint" aria-hidden="true"><span></span>листайте</div>
@@ -603,7 +604,7 @@ var SITES = [
   gsap.from('.ring .ph', { opacity: 0, scale: .6, duration: 1.2, stagger: .06, ease: 'power3.out', delay: .2 });
 
   // счётчики
-  document.querySelectorAll('.stats b').forEach(function(b){
+  document.querySelectorAll('.stats [data-n]').forEach(function(b){
     var o = { v: 0 }; gsap.to(o, { v: +b.dataset.n, duration: 1.6, delay: .8, ease: 'power2.out', onUpdate: function(){ b.textContent = Math.round(o.v); } });
   });
 
